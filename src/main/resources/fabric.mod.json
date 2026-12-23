@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fakeeconomy",
+  "version": "${version}",
+  "name": "FakeEconomy",
+  "description": "A client-side visual economy simulator. It never changes server balances.",
+  "authors": ["diexaskk"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["it.diexaskk.fakeeconomy.FakeEconomyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
